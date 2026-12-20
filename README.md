@@ -7,6 +7,7 @@
 
   A bright, silly 2.5D cartoon death game starring Oscar.
   100 quick mini-games, with some longer rides. 10 chapters. 14 ways to play. 75 trophies.
+  Now with a Daily Challenge, a 7-day gift calendar, daily missions, a Sticker Album, Dress Oscar, bonus puzzle rounds, Boss Rush and Endless Mode.
 </div>
 
 ---
@@ -16,38 +17,38 @@
 ### Android (landscape)
 | | |
 |---|---|
-| **File** | 100-Bad-Ways-to-Die-v1.3.0-debug.apk |
-| **Download** | **[Download the APK from Gofile](https://gofile.io/d/hIWGuaAp)** |
-| **Size** | 8.3 MB (8,656,327 bytes) |
-| **SHA-256** | 9136ca223af7d7eed9ddca3febe4f10c0e8da57b705d713ba7db45e7c7d755ea |
+| **File** | 100-Bad-Ways-to-Die-v1.4.0-debug.apk |
+| **Download** | **[Download the APK from Gofile](https://gofile.io/d/hxe83vj7)** |
+| **Size** | 8.3 MB (8,676,807 bytes) |
+| **SHA-256** | 3b67ce8bc5ba5ed001b73d060b9ab45af105c2cc99a6911f57d3b53104f6cc0b |
 | **Works on** | Android 7.0 and newer (built and tested on Android 16 phones) |
 
-Install it over v1.2.1 or older and your stars, trophies, settings and progress are kept. The game is fully offline: no account, no ads, no internet. Only vibration is used. This is a debug-signed build for sharing with friends; if Play Protect warns you, choose Install anyway.
+Install it over v1.3.0 or older and your stars, trophies, settings and progress are kept. The game is fully offline: no account, no ads, no internet, no paid items. Only vibration is used. This is a debug-signed build for sharing with friends; if Play Protect warns you, choose Install anyway.
 
 ### Windows PC (portable, no installer)
 | | |
 |---|---|
-| **File** | 100-Bad-Ways-to-Die-Windows-x64-v1.3.0.zip |
-| **Download** | **[Download the Windows build from Gofile](https://gofile.io/d/Ere6UFBy)** |
-| **Size** | 159 MB (166,975,219 bytes) |
-| **SHA-256** | f86604b7eb212ce46f6c6f21c3242a9e4613a2ac91ac51de51ce24ef30e678e1 |
+| **File** | 100-Bad-Ways-to-Die-Windows-x64-v1.4.0.zip |
+| **Download** | **[Download the Windows build from Gofile](https://gofile.io/d/MLUJZ30v)** |
+| **Size** | 159 MB (166,995,826 bytes) |
+| **SHA-256** | e8f5c6e110adcc32db9865ca084c0f18bf430b34a8e36165f0f21c10ef04241a |
 | **Works on** | Windows 10 / 11, 64-bit |
 
 Unzip, open the folder 100 Bad Ways to Die-win32-x64, and run 100 Bad Ways to Die.exe. Press F11 for fullscreen. Mouse, touchscreen or keyboard all work. If SmartScreen warns you, click More info, then Run anyway.
 
 ---
 
-## What is new in v1.3.0
+## What is new in v1.4.0
 
-- **Some levels are now longer rides.** 30 of the 100 levels are long: 10 chapter bosses and 20 normal long levels (two in each chapter). The other 70 levels stay quick and short, at 11 to 17 seconds.
-- **Bosses are multi-stage.** All 10 boss levels (10, 20, 30 … 100) now run 4 stages in a row, each with a different control. Level 100 is the finale and runs 5 stages. Boss timers are 35 to 43 seconds; level 100 has 50 seconds.
-- **Normal long levels.** Levels ending in 3 (3, 13, 23 … 93) run 3 stages in 32 seconds. Levels ending in 7 (7, 17, 27 … 97) run 2 stages in 27 seconds. Each stage uses a different control, so a quick save leads straight into the next problem.
-- **A short beat between stages.** When you clear a stage, the game shows "STAGE n CLEARED!" and the next control for a moment. The timer keeps running, and taps wait for the beat.
-- **Clear markers and a fitting timer.** Long levels show a small LONG tag on the level map (bosses show 👑 LONG). The level title and intro say LONG, and the timer matches the new length. Boss levels are a bit further apart, so you have time for every stage.
-- **Fair stars.** On long levels, 3 stars need a clean, quick run with good timing on the precision stages. The hidden ✨ bonus still gives the third star where it exists.
-- **Two new trophies.** Long Haul (beat a long level) and Long-Game Legend (beat 10 long levels). 75 trophies in total.
-- **Same look and features as v1.2.1.** Softer, cleaner effects, High / Low / Off setting, 14 controls, 100 levels, saves, stars, name, credit and donate link are all kept. Old saves load, and your old stars count for the new long-level trophies.
-- **Smaller Windows zip.** Test and screenshot files were left out of the Windows package on purpose.
+- **Daily Challenge.** Every day picks one level from the date, so every player gets the same level on the same day, with no internet needed. Each player gets one try and one retry, one score, and a small calendar of the last 28 days. It is shown on the home screen with a glowing Daily button.
+- **7-day gift calendar with a gentle streak.** Claim a small gift each day: Sticker Points, and a free sticker on day 7. Miss one day and your free streak freeze saves the streak. Miss more and the calendar starts again at day 1 and the freeze comes back. No harsh wipe.
+- **Three daily missions.** Examples: find 3 sparkles, earn 5 three-star wins, beat a boss without dying, solve a bonus puzzle, win the Daily Challenge, collect today's gift. Claim each finished mission for Sticker Points, and get a big bonus when all three are done.
+- **Sticker Album.** Every level and chapter gives stickers of Oscar's gags and friends. 60 stickers across 10 pages, one page per chapter. Duplicates become Sticker Points, and 30 points fill any missing sticker. Complete a page for a reward; page 5 gives the Angel Halo hat and page 10 gives the Golden Oscar skin.
+- **Dress Oscar.** Outfits, hats and skins for Oscar, chosen on the home screen and shown in the game and on the home scene. Unlock them with stars, trophies and completed album pages: 7 outfits, 8 hats and 4 skins.
+- **Two bonus puzzle rounds.** After a chapter boss (or from the result card) you can play a quick bonus puzzle in the same funny tone: **Arrow Avalanche** (tap blocks in the order they can slide free) and **Sort the Mess** (tap a messy item, then tap the right bin). A wrong tap squashes Oscar, and you get a fast retry. Solve it for 25 Sticker Points.
+- **Boss Rush and Endless Mode.** Both unlock after your first boss. Boss Rush replays every boss you have beaten back to back: one death ends the run, restart is instant, and your best time is saved. Endless Mode shuffles the levels you have won into a never-ending run and saves your best streak.
+- **Home progress path.** The home screen now shows "Level X of 100", a filling progress bar, and the next reward. The first reward lands at level 2, so it comes within your first two minutes of play.
+- **Everything from v1.3.0 stays.** 70 quick levels and 30 longer multi-stage levels, LONG map tags, soft High / Low / Off effects, 14 controls, 100 levels, 75 trophies, old saves and settings. All new progress is saved on your device and survives a restart.
 
 ## What is inside
 
@@ -55,6 +56,8 @@ Unzip, open the folder 100 Bad Ways to Die-win32-x64, and run 100 Bad Ways to Di
 - **14 simple controls:** tap, double tap, hold, drag, swipe, timing, stop the needle, pick, draw a circle, trace a path, aim and release, tap in sequence, scratch and catch.
 - **1 to 3 stars per level.** Win fast and clean for three stars. You only need one star to unlock the next level.
 - **Real progression.** Best stars, deaths, streaks and trophies are saved on your device. Continue always takes you to the next bad idea.
+- **Daily reasons to come back.** Daily Challenge, 7-day gifts, three missions and a sticker album, all offline.
+- **Boss Rush and Endless Mode.** One-more-run modes for after you beat your first boss.
 - **75 achievements**, with popups and a Trophy Cabinet. Some only unlock when you die in a very specific, very stupid way.
 - **Ending.** Beat level 100 to see what Oscar survived, with a finish screen and your stats.
 - **Bright 2.5D cartoon look.** Layered parallax scenes, soft shadows, floor perspective, light and atmosphere, and a fully drawn Oscar across fifteen locations.
