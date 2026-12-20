@@ -15,12 +15,14 @@
 ### Android (made for phones, landscape)
 | | |
 |---|---|
-| **File** | `100-Bad-Ways-to-Die-v1.0.0-debug.apk` |
-| **Download** | **[Download the APK from Gofile](https://gofile.io/d/48ls3hEW)** |
-| **Size** | 8.3 MB (8,631,751 bytes) |
-| **SHA-256** | `f8e60884c30de13c0b2f639acd33e93266e977b08e8460f04e2286209c11f101` |
-| **Works on** | Android 7.0 and newer (built for Android 16 / POCO X6 Pro class phones) |
+| **File** | `100-Bad-Ways-to-Die-v1.0.1-debug.apk` |
+| **Download** | **[Download the APK from Gofile](https://gofile.io/d/UjWNDLpk)** |
+| **Size** | 8.6 MB (8,635,847 bytes) |
+| **SHA-256** | `4dd7fffd1268ce94e3b8902f88055451ea1a00049930216de0ee1f259ccb9a6a` |
+| **Works on** | Android 7.0 and newer (built and tested on Android 16 / POCO X6 Pro class phones) |
 | **Needs** | Nothing. No account, no ads, no internet. Fully offline. |
+
+> **v1.0.1** fixes a crash on launch on Android 16 phones. If an update is offered after v1.0.0, install it over the old version; your stars and trophies are kept. If the game ever hits a startup error, it now shows a readable message with a **Copy error** button instead of closing.
 
 **How to install**
 1. Open the download link on your Android phone and download the APK.
@@ -33,10 +35,10 @@
 ### Windows PC (portable, no installer)
 | | |
 |---|---|
-| **File** | `100-Bad-Ways-to-Die-Windows-x64-v1.0.0.zip` |
-| **Download** | **[Download the Windows build from Gofile](https://gofile.io/d/rve3522f)** |
-| **Size** | 159 MB (166,953,045 bytes) |
-| **SHA-256** | `a6fdf56d0e9931e7250257201608a40788e07ac1cf0b39622545868d450950f9` |
+| **File** | `100-Bad-Ways-to-Die-Windows-x64-v1.0.1.zip` |
+| **Download** | **[Download the Windows build from Gofile](https://gofile.io/d/2SQ0AXKT)** |
+| **Size** | 160 MB (168,085,111 bytes) |
+| **SHA-256** | `da0821b638992529bb6c2898fece1540df0fdd012665cfac400035cbd6fd7939` |
 | **Works on** | Windows 10 / 11, 64-bit |
 
 **How to run**
