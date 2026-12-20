@@ -16,10 +16,10 @@
 ### Android (landscape)
 | | |
 |---|---|
-| **File** | 100-Bad-Ways-to-Die-v1.2.0-debug.apk |
-| **Download** | **[Download the APK from Gofile](https://gofile.io/d/VwP1OhS2)** |
+| **File** | 100-Bad-Ways-to-Die-v1.2.1-debug.apk |
+| **Download** | **[Download the APK from Gofile](https://gofile.io/d/NEx8uIRo)** |
 | **Size** | 8.3 MB (8,656,327 bytes) |
-| **SHA-256** | de73ea220cd0a2453c6db512f340f2c0b3707ea4882091453c5397b7b379197c |
+| **SHA-256** | 369b4f3b42fe90386a66696f3be8a19631c257b091bc1f14d63aded853f09885 |
 | **Works on** | Android 7.0 and newer (built and tested on Android 16 phones) |
 
 Install it over v1.1.0 and your stars, trophies, settings and progress are kept. The game is fully offline: no account, no ads, no internet. Only vibration is used. This is a debug-signed build for sharing with friends; if Play Protect warns you, choose Install anyway.
@@ -27,25 +27,22 @@ Install it over v1.1.0 and your stars, trophies, settings and progress are kept.
 ### Windows PC (portable, no installer)
 | | |
 |---|---|
-| **File** | 100-Bad-Ways-to-Die-Windows-x64-v1.2.0.zip |
-| **Download** | **[Download the Windows build from Gofile](https://gofile.io/d/8cupOQgy)** |
-| **Size** | 176 MB (184,111,750 bytes) |
-| **SHA-256** | b46a068211de5d36b0d4c6d3d1ed7019eb16f75c44db90944673c9276c78bab9 |
+| **File** | 100-Bad-Ways-to-Die-Windows-x64-v1.2.1.zip |
+| **Download** | **[Download the Windows build from Gofile](https://gofile.io/d/Hfd7GDYi)** |
+| **Size** | 246 MB (257,551,432 bytes) |
+| **SHA-256** | de62d14689742752925fed9ce1fd511f01e62b6f0478d0713b72de93f441cc65 |
 | **Works on** | Windows 10 / 11, 64-bit |
 
 Unzip, open the folder 100 Bad Ways to Die-win32-x64, and run 100 Bad Ways to Die.exe. Press F11 for fullscreen. Mouse, touchscreen or keyboard all work. If SmartScreen warns you, click More info, then Run anyway.
 
 ---
 
-## What is new in v1.2.0
+## What is new in v1.2.1
 
-- **Every scene feels like a real place.** Soft moving shadows, warm pools of lamp light, glowing sparkles, fire and hazards, plus drifting dust, snow, rain, bubbles, embers, steam and petals that fit each chapter.
-- **Day, sunset, night and dim interiors.** Each chapter gets its own colour mood, a light fog and a soft vignette. The action stays bright and easy to read.
-- **Depth and motion.** Background layers shift a little as you play, and bright things bloom softly.
-- **Deaths go out with style.** A screen flash, a quick zoom, a burst of particles from Oscar and a shockwave ring. Winning still feels golden.
-- **New Effects setting: High, Low or Off.** Tap the gear on the home screen to pick. High gives the full show, Low keeps the light and shadows with fewer particles, Off is the plain fast look. Your choice is saved, and phones with reduced motion turned on start on Low automatically.
-
----
+- **Softer, cleaner effects.** v1.2.0 washed bright scenes in cyan-white haze. Now the bloom is small and tight and only lifts near-white highlights, glow halos are small, and walls and floors keep their own colours.
+- **Calm light and weather.** Only a slight colour tint, very faint fog and vignette, light film grain, and fewer, smaller drifting particles. Shadows stay soft and subtle.
+- **Crisp controls.** The arrow button, timer and other controls have a clean edge with almost no glow, and Oscar, hazards and targets stay sharp and easy to read.
+- **Same features, same setting.** High gives a light moody cartoon look, Low is even lighter, Off is the plain look. Shadows, per-chapter weather, the death flourish and the short death slow-motion are still there. Your choice is saved, and phones with reduced motion turned on start on Low automatically.
 
 ## What is inside
 
