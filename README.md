@@ -17,24 +17,33 @@
 ### Android (landscape)
 | | |
 |---|---|
-| **File** | 100-Bad-Ways-to-Die-v1.4.0-debug.apk |
-| **Download** | **[Download the APK from Gofile](https://gofile.io/d/hxe83vj7)** |
-| **Size** | 8.3 MB (8,676,807 bytes) |
-| **SHA-256** | 3b67ce8bc5ba5ed001b73d060b9ab45af105c2cc99a6911f57d3b53104f6cc0b |
+| **File** | 100-Bad-Ways-to-Die-v1.4.1-debug.apk |
+| **Download** | **[Download the APK from Gofile](https://gofile.io/d/spwoYaWK)** |
+| **Size** | 8.3 MB (8,680,903 bytes) |
+| **SHA-256** | 858576b7409981257f6bb03719f1e79ab13486e33bec41facb0f1b8516b36daa |
 | **Works on** | Android 7.0 and newer (built and tested on Android 16 phones) |
 
-Install it over v1.3.0 or older and your stars, trophies, settings and progress are kept. The game is fully offline: no account, no ads, no internet, no paid items. Only vibration is used. This is a debug-signed build for sharing with friends; if Play Protect warns you, choose Install anyway.
+Install it over v1.4.0 or older and your stars, trophies, settings and progress are kept. The game is fully offline: no account, no ads, no internet, no paid items. Only vibration is used. This is a debug-signed build for sharing with friends; if Play Protect warns you, choose Install anyway.
 
 ### Windows PC (portable, no installer)
 | | |
 |---|---|
-| **File** | 100-Bad-Ways-to-Die-Windows-x64-v1.4.0.zip |
-| **Download** | **[Download the Windows build from Gofile](https://gofile.io/d/MLUJZ30v)** |
-| **Size** | 159 MB (166,995,826 bytes) |
-| **SHA-256** | e8f5c6e110adcc32db9865ca084c0f18bf430b34a8e36165f0f21c10ef04241a |
+| **File** | 100-Bad-Ways-to-Die-Windows-x64-v1.4.1.zip |
+| **Download** | **[Download the Windows build from Gofile](https://gofile.io/d/9u7KOO0k)** |
+| **Size** | 159 MB (166,996,034 bytes) |
+| **SHA-256** | c8ff488318c6d29e324c66cb85be7ea5447cab26bd7c279b3209f996a93758c5 |
 | **Works on** | Windows 10 / 11, 64-bit |
 
 Unzip, open the folder 100 Bad Ways to Die-win32-x64, and run 100 Bad Ways to Die.exe. Press F11 for fullscreen. Mouse, touchscreen or keyboard all work. If SmartScreen warns you, click More info, then Run anyway.
+
+---
+
+## What is new in v1.4.1
+
+- **Much smoother on phones.** This update fixes the lag reported in v1.4.0. Levels, the home scene, the Album and Dress Oscar now do far less work on every frame, especially with Effects set to High.
+- **Same soft look.** The soft glow, vignette, grain, shadows and floating particles stay. High, Low and Off all still work, and you can change them any time in Settings.
+- **Nothing removed.** All v1.4.0 features are here: Daily Challenge, gifts, missions, Sticker Album, Dress Oscar, Arrow Avalanche, Sort the Mess, Boss Rush, Endless Mode and the home progress path. 100 levels, 75 trophies and 14 controls are unchanged.
+- **Your save is safe.** Install over v1.4.0 (or any older version) and your stars, trophies, outfits, stickers and settings are kept.
 
 ---
 
